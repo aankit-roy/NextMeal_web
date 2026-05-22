@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NextMeal instantly converts recipe videos into ingredients, grocery lists, and step-by-step cooking guidance using AI. Download now on Google Play.">
+  <meta name="keywords" content="NextMeal, recipe app, cooking assistant, AI cooking, grocery list, meal planning, recipe extractor">
+  <meta name="author" content="NextMeal">
+  <meta property="og:title" content="NextMeal — Turn Recipe Videos Into Real Meals">
+  <meta property="og:description" content="NextMeal instantly converts recipe videos into ingredients, grocery lists, and step-by-step cooking guidance using AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/app-icon.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1b5e20">
+
+  <title>NextMeal — Turn Recipe Videos Into Real Meals | AI Cooking Assistant</title>
+  <link rel="icon" type="image/png" href="assets/images/app-icon.png">
+
+  <!-- Modular CSS -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/problems.css">
+  <link rel="stylesheet" href="css/features.css">
+  <link rel="stylesheet" href="css/benefits.css">
+  <link rel="stylesheet" href="css/preview.css">
+  <link rel="stylesheet" href="css/cta.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION
+       ============================================= -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand" id="nav-brand">
+        <img src="assets/images/app-icon.png" alt="NextMeal Logo" loading="eager">
+        <span>NextMeal</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#problems">Problem</a>
+        <a href="#features">Features</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#preview">Preview</a>
+        <a href="https://play.google.com/store/apps/details?id=com.aankit.NextMeal"
+           target="_blank" rel="noopener noreferrer"
+           class="nav-cta" id="nav-download-btn">
+          Download App
+        </a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </nav>
+
+  <!-- =============================================
+       SECTION 1 — HERO
+       ============================================= -->
+  <section class="hero" id="hero">
+    <div class="hero-noise" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-particles" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-content reveal-left">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          AI-Powered Cooking Assistant
+        </div>
+
+        <h1>
+          Turn Recipe Videos<br>Into <span class="highlight">Real Meals</span>
+        </h1>
+
+        <p class="hero-description">
+          NextMeal instantly converts recipe videos into ingredients, grocery lists,
+          and step-by-step cooking guidance using AI.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="https://play.google.com/store/apps/details?id=com.aankit.NextMeal"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-primary btn-lg" id="hero-download-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 512 512" fill="currentColor">
+              <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/>
+            </svg>
+            Download on Google Play
+          </a>
+          <a href="#features" class="btn btn-secondary btn-lg" id="hero-learn-btn">
+            Learn More
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 7h10v10"/><path d="M7 17 17 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="number" data-count="5" data-suffix="+">0</div>
+            <div class="label">Core Features</div>
+          </div>
+          <div class="hero-stat">
+            <div class="number" data-count="3" data-suffix="">0</div>
+            <div class="label">Platforms Supported</div>
+          </div>
+          <div class="hero-stat">
+            <div class="number" data-count="100" data-suffix="%">0</div>
+            <div class="label">Free to Use</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-right">
+        <div class="phone-wrapper">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone-frame">
+            <img src="assets/images/screen-home.png" alt="NextMeal App — Home Screen" loading="eager">
+          </div>
+
+          <div class="floating-badge badge-1">
+            <div class="badge-icon">🎥</div>
+            <div>
+              <div class="badge-label">Extract from</div>
+              <div class="badge-text">Video → Recipe</div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-2">
+            <div class="badge-icon">🛒</div>
+            <div>
+              <div class="badge-label">Auto-generated</div>
+              <div class="badge-text">Grocery List</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave divider -->
+    <div class="hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,50 1440,40 L1440,80 L0,80 Z" fill="#f8faf8"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SECTION 2 — THE PROBLEM
+       ============================================= -->
+  <section class="problems" id="problems">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">The Problem</span>
+        <h2 class="section-title">Stop Rewatching Recipe Videos</h2>
+        <p class="section-subtitle">
+          We've all been there — saving recipe videos but never actually cooking them. Here's why it keeps happening.
+        </p>
+      </div>
+
+      <div class="problems-grid">
+        <div class="problem-card reveal reveal-delay-1" id="problem-saving">
+          <div class="problem-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                 stroke="#388e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+            </svg>
+          </div>
+          <h3>Saving but Never Cooking</h3>
+          <p>You save dozens of recipe videos but never get around to actually cooking any of them.</p>
+        </div>
+
+        <div class="problem-card reveal reveal-delay-2" id="problem-ingredients">
+          <div class="problem-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                 stroke="#388e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+            </svg>
+          </div>
+          <h3>Forgetting Ingredients</h3>
+          <p>You remember the dish but forget half the ingredients when you're at the store.</p>
+        </div>
+
+        <div class="problem-card reveal reveal-delay-3" id="problem-grocery">
+          <div class="problem-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                 stroke="#388e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/>
+              <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+            </svg>
+          </div>
+          <h3>Messy Grocery Planning</h3>
+          <p>Manually writing down ingredients from multiple recipes is chaotic and error-prone.</p>
+        </div>
+
+        <div class="problem-card reveal reveal-delay-4" id="problem-switching">
+          <div class="problem-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                 stroke="#388e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M9 21V9"/>
+            </svg>
+          </div>
+          <h3>Switching Between Apps</h3>
+          <p>Jumping between YouTube, notes, and grocery apps while cooking is frustrating.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SECTION 3 — FEATURES
+       ============================================= -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Features</span>
+        <h2 class="section-title">Everything You Need To Cook — In One App</h2>
+        <p class="section-subtitle">
+          AI-powered recipe extraction, smart grocery lists, and guided cooking — all in one place.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card featured reveal reveal-delay-1" id="feature-extraction">
+          <div class="feature-icon"><span>🎥</span></div>
+          <h3>Smart Recipe Extraction</h3>
+          <p>Paste a YouTube, Instagram, or TikTok recipe link and instantly extract ingredients and cooking steps. Powered by AI for maximum accuracy.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-2" id="feature-grocery">
+          <div class="feature-icon"><span>🛒</span></div>
+          <h3>Smart Grocery Lists</h3>
+          <p>Automatically organize ingredients into easy shopping lists. Check items off as you shop.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-3" id="feature-cookmode">
+          <div class="feature-icon"><span>👨‍🍳</span></div>
+          <h3>Interactive Cook Mode</h3>
+          <p>Follow distraction-free step-by-step cooking guidance. No more rewinding videos.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-4" id="feature-ai">
+          <div class="feature-icon"><span>💬</span></div>
+          <h3>AI Cooking Assistant</h3>
+          <p>Ask cooking questions and get instant recipe help. Like having a chef by your side.</p>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-5" id="feature-sync">
+          <div class="feature-icon"><span>☁️</span></div>
+          <h3>Cloud Sync</h3>
+          <p>Access your saved recipes across all your devices seamlessly. Never lose a recipe again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SECTION 4 — BENEFITS
+       ============================================= -->
+  <section class="benefits" id="benefits">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Benefits</span>
+        <h2 class="section-title">Cook Faster. Plan Smarter.</h2>
+        <p class="section-subtitle">
+          NextMeal doesn't just organize recipes — it transforms the way you cook every day.
+        </p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card reveal reveal-delay-1" id="benefit-time">
+          <span class="benefit-emoji">⏱️</span>
+          <h3>Save Time While Cooking</h3>
+        </div>
+        <div class="benefit-card reveal reveal-delay-2" id="benefit-notes">
+          <span class="benefit-emoji">📝</span>
+          <h3>No Manual Note-Taking</h3>
+        </div>
+        <div class="benefit-card reveal reveal-delay-3" id="benefit-planning">
+          <span class="benefit-emoji">🛒</span>
+          <h3>Better Grocery Planning</h3>
+        </div>
+        <div class="benefit-card reveal reveal-delay-4" id="benefit-organized">
+          <span class="benefit-emoji">📂</span>
+          <h3>Organized Recipes Instantly</h3>
+        </div>
+        <div class="benefit-card reveal reveal-delay-5" id="benefit-beginner">
+          <span class="benefit-emoji">👨‍🍳</span>
+          <h3>Beginner-Friendly Cooking</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SECTION 5 — APP PREVIEW
+       ============================================= -->
+  <section class="app-preview" id="preview">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">App Preview</span>
+        <h2 class="section-title">See NextMeal In Action</h2>
+        <p class="section-subtitle">
+          Explore the beautiful, intuitive interface designed to make cooking effortless.
+        </p>
+      </div>
+
+      <div class="preview-carousel reveal">
+        <div class="preview-track-wrapper">
+          <div class="preview-track" id="preview-track">
+            <div class="preview-slide">
+              <div class="preview-slide-inner">
+                <img src="assets/images/screen-home.png" alt="Home Screen" loading="lazy">
+                <div class="preview-slide-label">Home Screen</div>
+              </div>
+            </div>
+            <div class="preview-slide">
+              <div class="preview-slide-inner">
+                <img src="assets/images/screen-recipe.png" alt="Recipe Details" loading="lazy">
+                <div class="preview-slide-label">Recipe Details</div>
+              </div>
+            </div>
+            <div class="preview-slide">
+              <div class="preview-slide-inner">
+                <img src="assets/images/screen-grocery.png" alt="Grocery List" loading="lazy">
+                <div class="preview-slide-label">Grocery List</div>
+              </div>
+            </div>
+            <div class="preview-slide">
+              <div class="preview-slide-inner">
+                <img src="assets/images/screen-cookmode.png" alt="Cook Mode" loading="lazy">
+                <div class="preview-slide-label">Cook Mode</div>
+              </div>
+            </div>
+            <div class="preview-slide">
+              <div class="preview-slide-inner">
+                <img src="assets/images/screen-ai-assistant.png" alt="AI Assistant" loading="lazy">
+                <div class="preview-slide-label">AI Assistant</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-controls">
+          <button class="preview-btn preview-btn-prev" id="preview-prev" aria-label="Previous slide">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6"/>
+            </svg>
+          </button>
+          <div class="preview-dots" id="preview-dots">
+            <button class="preview-dot active" aria-label="Slide 1"></button>
+            <button class="preview-dot" aria-label="Slide 2"></button>
+            <button class="preview-dot" aria-label="Slide 3"></button>
+            <button class="preview-dot" aria-label="Slide 4"></button>
+            <button class="preview-dot" aria-label="Slide 5"></button>
+          </div>
+          <button class="preview-btn preview-btn-next" id="preview-next" aria-label="Next slide">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SECTION 6 — DOWNLOAD CTA
+       ============================================= -->
+  <section class="cta" id="download">
+    <div class="cta-grid" aria-hidden="true"></div>
+    <div class="container">
+      <span class="section-tag light reveal">Get Started</span>
+      <h2 class="reveal">Your Next Meal Starts Here</h2>
+      <p class="reveal">
+        Download NextMeal and turn saved recipe videos into real meals. It's free, fast, and powered by AI.
+      </p>
+      <a href="https://play.google.com/store/apps/details?id=com.aankit.NextMeal"
+         target="_blank" rel="noopener noreferrer"
+         class="btn btn-white btn-lg reveal" id="cta-download-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 512 512" fill="currentColor">
+          <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/>
+        </svg>
+        Download on Google Play
+      </a>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SECTION 7 — FOOTER
+       ============================================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <img src="assets/images/app-icon.png" alt="NextMeal" loading="lazy">
+        <span>NextMeal</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#" id="footer-privacy">Privacy Policy</a>
+        <a href="mailto:contact@nextmeal.app" id="footer-contact">Contact Us</a>
+        <a href="https://play.google.com/store/apps/details?id=com.aankit.NextMeal"
+           target="_blank" rel="noopener noreferrer" id="footer-playstore">Google Play</a>
+      </div>
+
+      <div class="footer-copy">
+        &copy; 2025 NextMeal. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

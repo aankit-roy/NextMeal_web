@@ -1,0 +1,84 @@
+/* ============================================
+   CTA SECTION
+   ============================================ */
+.cta {
+  padding: 130px 0;
+  background: var(--gradient-cta);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Mesh orbs */
+.cta::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(46, 125, 50, 0.35), transparent 65%);
+  animation: ctaOrb 10s ease-in-out infinite;
+  filter: blur(40px);
+}
+
+.cta::after {
+  content: '';
+  position: absolute;
+  bottom: -100px;
+  left: -100px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(102, 187, 106, 0.2), transparent 65%);
+  animation: ctaOrb 14s ease-in-out infinite reverse;
+  filter: blur(50px);
+}
+
+@keyframes ctaOrb {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(20px, -30px) scale(1.1); }
+}
+
+/* Grid overlay */
+.cta-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 80px 80px;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+}
+
+.cta .container {
+  position: relative;
+  z-index: 2;
+}
+
+.cta h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 16px;
+  letter-spacing: -0.025em;
+}
+
+.cta p {
+  font-size: 1.12rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 44px;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+
+.cta .btn-white {
+  font-size: 1rem;
+  padding: 18px 42px;
+}
